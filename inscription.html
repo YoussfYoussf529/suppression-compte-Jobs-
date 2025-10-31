@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Supprimer mon compte — Jobs</title>
+  <meta name="description" content="Suppression de compte pour l'application Jobs – développée par Youssef.">
+  <style>
+    :root{
+      --bg:#f0f7f5;
+      --card:#ffffff;
+      --accent:#25D366;
+      --accent-dark:#1aa85d;
+      --text:#0b2a1a;
+      --muted:#516B5A;
+      --btn-hover:#1ec155;
+      --shadow:0 8px 24px rgba(0,0,0,0.08);
+    }
+    body{
+      font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; 
+      background:linear-gradient(120deg, #e0f7f2, #f9fdfd);
+      color:var(--text);
+      margin:0; padding:24px;
+    }
+    .container{
+      max-width:820px;
+      margin:32px auto;
+      padding:36px;
+      background:var(--card);
+      border-radius:16px;
+      box-shadow:var(--shadow);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .container:hover{
+      transform: translateY(-6px);
+      box-shadow:0 12px 32px rgba(0,0,0,0.12);
+    }
+    header{
+      text-align:center;
+      margin-bottom:24px;
+    }
+    header img{
+      max-width:120px;
+      margin-bottom:12px;
+      animation: fadeIn 1s ease forwards;
+    }
+    @keyframes fadeIn{from{opacity:0; transform: translateY(-10px);} to{opacity:1; transform:translateY(0);}}
+    h1{
+      font-size:28px;
+      margin-bottom:8px;
+      color:var(--accent-dark);
+    }
+    .app-info{
+      text-align:center;
+      font-size:15px;
+      margin-bottom:24px;
+      color:var(--text);
+    }
+    p.lead{
+      margin-bottom:24px;
+      color:var(--muted);
+      text-align:center;
+    }
+    .step{
+      display:flex;
+      gap:14px;
+      align-items:flex-start;
+      padding:18px;
+      border-radius:12px;
+      background:#f2fbf6;
+      margin-bottom:18px;
+      border-left:5px solid var(--accent);
+      transition: transform 0.2s;
+    }
+    .step:hover{transform: translateX(4px);}
+    .step .num{
+      min-width:42px;
+      height:42px;
+      border-radius:10px;
+      background:var(--accent);
+      color:#fff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      font-size:18px;
+    }
+    .btn{
+      display:inline-flex;
+      gap:10px;
+      align-items:center;
+      padding:12px 20px;
+      border-radius:14px;
+      text-decoration:none;
+      font-weight:600;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .btn:hover{transform: translateY(-2px);}
+    .btn-whatsapp{background:linear-gradient(90deg,#23c85b,#1aa85d); color:#fff;}
+    .btn-whatsapp:hover{background:#1ec155;}
+    .btn-call{background:#eef7ef; color:var(--text); border:1px solid #e6f3ea;}
+    .note{font-size:13px;color:var(--muted);margin-top:6px}
+    .sample{
+      background:#f8fff9;
+      padding:12px;
+      border-radius:10px;
+      margin-top:10px;
+      font-family:monospace;
+      font-size:13px;
+      color:#0b3b22;
+      white-space: pre-line;
+    }
+    footer{
+      margin-top:32px;
+      font-size:13px;
+      color:var(--muted);
+      text-align:center;
+    }
+    @media (max-width:520px){
+      .container{padding:24px;}
+      header img{max-width:100px;}
+    }
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <header>
+      <img src="logo_jobs.png" alt="Logo Jobs">
+      <h1>Supprimer votre compte — Jobs</h1>
+      <div class="app-info">
+        Application : <strong>Jobs</strong> — développée par <strong>Youssef</strong>
+      </div>
+    </header>
+
+    <p class="lead">
+      Pour demander la suppression définitive de votre compte et de vos données, suivez les étapes ci-dessous. Chaque demande est vérifiée avant traitement.
+    </p>
+
+    <div class="step">
+      <div class="num">1</div>
+      <div>
+        <strong>Envoyez un message WhatsApp</strong>
+        <div class="note">Cliquez sur le bouton ci-dessous pour ouvrir la conversation sur WhatsApp Web ou mobile.</div>
+      </div>
+    </div>
+    <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap; margin-bottom:16px; justify-content:center;">
+      <a class="btn btn-whatsapp" href="https://wa.me/21622086646" target="_blank" rel="noopener noreferrer">Contacter sur WhatsApp</a>
+      <a class="btn btn-call" href="tel:+21622086646">Appeler : +216 220 866 46</a>
+    </div>
+
+    <div class="step">
+      <div class="num">2</div>
+      <div>
+        <strong>Indiquez dans votre message :</strong>
+        <div class="sample">Bonjour, je souhaite supprimer définitivement mon compte lié au mail/prénom : [votre email / nom complet]
+Raison (facultatif) : [raison]</div>
+        <div class="note">Une preuve d'identité peut être demandée pour confirmer la demande.</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="num">3</div>
+      <div>
+        <strong>Traitement de la demande</strong>
+        <div class="note">Après réception et vérification, votre compte et vos données personnelles seront supprimés définitivement.</div>
+      </div>
+    </div>
+
+    <footer>
+      <strong>Contact WhatsApp :</strong> +216 220 866 46 — ou utilisez le bouton ci-dessus.<br>
+      &copy; 2025 Jobs — Tous droits réservés
+    </footer>
+  </main>
+</body>
+</html>
